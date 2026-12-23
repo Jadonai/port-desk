@@ -1,0 +1,116 @@
+test_bind_failure (test_portdesk.Tests.test_bind_failure) ... ok
+test_duplicate_bad_port (test_portdesk.Tests.test_duplicate_bad_port) ... ok
+test_exact_forward_and_defaults (test_portdesk.Tests.test_exact_forward_and_defaults) ... ok
+test_existing_listener_not_stopped (test_portdesk.Tests.test_existing_listener_not_stopped) ... ok
+test_exited_child_no_kill (test_portdesk.Tests.test_exited_child_no_kill) ... ok
+test_netstat (test_portdesk.Tests.test_netstat) ... ok
+test_no_autoconnect (test_portdesk.Tests.test_no_autoconnect) ... ok
+test_open_local_only (test_portdesk.Tests.test_open_local_only) ... ok
+test_owner_unavailable (test_portdesk.Tests.test_owner_unavailable) ... ok
+test_profile_store (test_portdesk.Tests.test_profile_store) ... ok
+test_quit_only_owned (test_portdesk.Tests.test_quit_only_owned) ... ok
+test_race_external (test_portdesk.Tests.test_race_external) ... ok
+test_separate_children (test_portdesk.Tests.test_separate_children) ... ok
+test_timeout_kills_only_owned (test_portdesk.Tests.test_timeout_kills_only_owned) ... ok
+test_unknown_and_malformed_host (test_portdesk.Tests.test_unknown_and_malformed_host) ... ok
+test_exact_same_edit_retains_guidance (test_portdesk_access.AccessTests.test_exact_same_edit_retains_guidance) ... ok
+test_invalid_file_is_held_not_overwritten (test_portdesk_access.AccessTests.test_invalid_file_is_held_not_overwritten) ... ok
+test_legacy_file_unchanged_and_default (test_portdesk_access.AccessTests.test_legacy_file_unchanged_and_default) ... ok
+test_machine_no_lookup (test_portdesk_access.AccessTests.test_machine_no_lookup) ... ok
+test_mapping_edit_resets_guidance (test_portdesk_access.AccessTests.test_mapping_edit_resets_guidance) ... ok
+test_mapping_remove_does_not_revive_old_guidance (test_portdesk_access.AccessTests.test_mapping_remove_does_not_revive_old_guidance) ... ok
+test_no_arbitrary_guidance_or_secret_fields (test_portdesk_access.AccessTests.test_no_arbitrary_guidance_or_secret_fields) ... ok
+test_unknown_flags_do_not_write_arbitrary_values (test_portdesk_access.AccessTests.test_unknown_flags_do_not_write_arbitrary_values) ... ok
+test_bad_port_refused (test_portdesk_discovery.Tests.test_bad_port_refused) ... ok
+test_discovery_fixed_readonly_shell (test_portdesk_discovery.Tests.test_discovery_fixed_readonly_shell) ... ok
+test_fake_transport_only (test_portdesk_discovery.Tests.test_fake_transport_only) ... ok
+test_host_option_refused (test_portdesk_discovery.Tests.test_host_option_refused) ... ok
+test_injected_ansi_denied (test_portdesk_discovery.Tests.test_injected_ansi_denied) ... ok
+test_mismatched_port_denied (test_portdesk_discovery.Tests.test_mismatched_port_denied) ... ok
+test_terminal_exact_target_and_no_remote_command (test_portdesk_discovery.Tests.test_terminal_exact_target_and_no_remote_command) ... ok
+test_transport_failure_refuses (test_portdesk_discovery.Tests.test_transport_failure_refuses) ... ok
+test_unknown_owner_data_not_disclosed (test_portdesk_discovery.Tests.test_unknown_owner_data_not_disclosed) ... ok
+test_valid_result (test_portdesk_discovery.Tests.test_valid_result) ... ok
+test_add_and_start (test_portdesk_gui.ControllerTests.test_add_and_start) ... ok
+test_add_save_not_connect (test_portdesk_gui.ControllerTests.test_add_save_not_connect) ... ok
+test_browser_open_refuses_unowned_and_external_urls (test_portdesk_gui.ControllerTests.test_browser_open_refuses_unowned_and_external_urls) ... ok
+test_close_only_own (test_portdesk_gui.ControllerTests.test_close_only_own) ... ok
+test_conflict_saved_off (test_portdesk_gui.ControllerTests.test_conflict_saved_off) ... ok
+test_profile_persistence_r1_compatibility (test_portdesk_gui.ControllerTests.test_profile_persistence_r1_compatibility) ... ok
+test_remove_external_mapping_confirms_no_kill (test_portdesk_gui.ControllerTests.test_remove_external_mapping_confirms_no_kill) ... ok
+test_remove_nonempty_profile_refused (test_portdesk_gui.ControllerTests.test_remove_nonempty_profile_refused) ... ok
+test_save_error_rolls_back_without_start (test_portdesk_gui.ControllerTests.test_save_error_rolls_back_without_start) ... ok
+test_toggle_one_only (test_portdesk_gui.ControllerTests.test_toggle_one_only) ... ok
+test_empty (test_portdesk_gui.LinuxOwnerTests.test_empty) ... ok
+test_excludes_other_ports (test_portdesk_gui.LinuxOwnerTests.test_excludes_other_ports) ... ok
+test_multiple_owners (test_portdesk_gui.LinuxOwnerTests.test_multiple_owners) ... ok
+test_named_owner (test_portdesk_gui.LinuxOwnerTests.test_named_owner) ... ok
+test_unowned_listener_unknown (test_portdesk_gui.LinuxOwnerTests.test_unowned_listener_unknown) ... ok
+test_linux_counts_only_selected (test_portdesk_insight.InsightTests.test_linux_counts_only_selected) ... ok
+test_missing_visibility (test_portdesk_insight.InsightTests.test_missing_visibility) ... ok
+test_no_claim_of_safety (test_portdesk_insight.InsightTests.test_no_claim_of_safety) ... ok
+test_unusual_binding_and_external_alert (test_portdesk_insight.InsightTests.test_unusual_binding_and_external_alert) ... ok
+test_windows_counts_no_listener (test_portdesk_insight.InsightTests.test_windows_counts_no_listener) ... ok
+test_check_available_no_action (test_portdesk_registry.RegistryTests.test_check_available_no_action) ... ok
+test_check_saved_and_external (test_portdesk_registry.RegistryTests.test_check_saved_and_external) ... ok
+test_edit_duplicate_restore (test_portdesk_registry.RegistryTests.test_edit_duplicate_restore) ... ok
+test_edit_external_mapping_keeps_process (test_portdesk_registry.RegistryTests.test_edit_external_mapping_keeps_process) ... ok
+test_edit_off_mapping (test_portdesk_registry.RegistryTests.test_edit_off_mapping) ... ok
+test_edit_on_refused (test_portdesk_registry.RegistryTests.test_edit_on_refused) ... ok
+test_linux_unknown_listener (test_portdesk_registry.RegistryTests.test_linux_unknown_listener) ... ok
+test_nonloopback_not_managed (test_portdesk_registry.RegistryTests.test_nonloopback_not_managed) ... ok
+test_registry_owned_external_distinct (test_portdesk_registry.RegistryTests.test_registry_owned_external_distinct) ... ok
+test_windows_listening_only (test_portdesk_registry.RegistryTests.test_windows_listening_only) ... ok
+test_add_start_stop (test_portdesk_web.BrowserTests.test_add_start_stop) ... ok
+test_bad_origin_mutation_refused (test_portdesk_web.BrowserTests.test_bad_origin_mutation_refused) ... ok
+test_code_and_session_not_same (test_portdesk_web.BrowserTests.test_code_and_session_not_same) ... ok
+test_dns_rebinding_host_refused (test_portdesk_web.BrowserTests.test_dns_rebinding_host_refused) ... ok
+test_expiry (test_portdesk_web.BrowserTests.test_expiry) ... ok
+test_local_port_conflict (test_portdesk_web.BrowserTests.test_local_port_conflict) ... ok
+test_login_and_status (test_portdesk_web.BrowserTests.test_login_and_status) ... ok
+test_logout_revokes_bearer (test_portdesk_web.BrowserTests.test_logout_revokes_bearer) ... ok
+test_no_arbitrary_command (test_portdesk_web.BrowserTests.test_no_arbitrary_command) ... ok
+test_no_dashboard_port_mapping (test_portdesk_web.BrowserTests.test_no_dashboard_port_mapping) ... ok
+test_non_json_refused (test_portdesk_web.BrowserTests.test_non_json_refused) ... ok
+test_origin_alternative_viewer_exact (test_portdesk_web.BrowserTests.test_origin_alternative_viewer_exact) ... ok
+test_origin_wrong_port_refused (test_portdesk_web.BrowserTests.test_origin_wrong_port_refused) ... ok
+test_preview_is_local_not_proxy (test_portdesk_web.BrowserTests.test_preview_is_local_not_proxy) ... ok
+test_profile_confirm_required (test_portdesk_web.BrowserTests.test_profile_confirm_required) ... ok
+test_project_named_only_and_confirmation (test_portdesk_web.BrowserTests.test_project_named_only_and_confirmation) ... ok
+test_project_requires_local_allowlist (test_portdesk_web.BrowserTests.test_project_requires_local_allowlist) ... ok
+test_public_page_has_no_saved_data (test_portdesk_web.BrowserTests.test_public_page_has_no_saved_data) ... ok
+test_r8_bulk_stop_only_owns (test_portdesk_web.BrowserTests.test_r8_bulk_stop_only_owns) ... ok
+test_r8_details_and_access (test_portdesk_web.BrowserTests.test_r8_details_and_access) ... ok
+test_r8_edit_does_not_start_and_protects_server_port (test_portdesk_web.BrowserTests.test_r8_edit_does_not_start_and_protects_server_port) ... ok
+test_r8_machine_identity_authenticated_only (test_portdesk_web.BrowserTests.test_r8_machine_identity_authenticated_only) ... ok
+test_r8_registry_and_check_require_auth (test_portdesk_web.BrowserTests.test_r8_registry_and_check_require_auth) ... ok
+test_r8_remote_inspection_fixed_saved_mapping (test_portdesk_web.BrowserTests.test_r8_remote_inspection_fixed_saved_mapping) ... ok
+test_rate_limit (test_portdesk_web.BrowserTests.test_rate_limit) ... ok
+test_unauthenticated_get_and_post (test_portdesk_web.BrowserTests.test_unauthenticated_get_and_post) ... ok
+test_bad_pin_refused (test_project_launcher.ProjectTests.test_bad_pin_refused) ... ok
+test_command_injection_refused (test_project_launcher.ProjectTests.test_command_injection_refused) ... ok
+test_commit_mismatch_hold (test_project_launcher.ProjectTests.test_commit_mismatch_hold) ... ok
+test_digest_changed (test_project_launcher.ProjectTests.test_digest_changed) ... ok
+test_dirty_hold (test_project_launcher.ProjectTests.test_dirty_hold) ... ok
+test_duplicate_port_refused (test_project_launcher.ProjectTests.test_duplicate_port_refused) ... ok
+test_external_preserved (test_project_launcher.ProjectTests.test_external_preserved) ... ok
+test_failed_gate_hold (test_project_launcher.ProjectTests.test_failed_gate_hold) ... ok
+test_fixed_recipe_launch (test_project_launcher.ProjectTests.test_fixed_recipe_launch) ... ok
+test_missing_loopback_marker (test_project_launcher.ProjectTests.test_missing_loopback_marker) ... ok
+test_missing_ready_stops_own_child (test_project_launcher.ProjectTests.test_missing_ready_stops_own_child) ... ok
+test_no_autostart (test_project_launcher.ProjectTests.test_no_autostart) ... ok
+test_unknown_owner_hold (test_project_launcher.ProjectTests.test_unknown_owner_hold) ... ok
+test_wrong_listener_stops_only_child (test_project_launcher.ProjectTests.test_wrong_listener_stops_only_child) ... ok
+test_wrong_root_refused (test_project_launcher.ProjectTests.test_wrong_root_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 104 tests in 10.127s
+
+OK
+
+R8_JS_SYNTAX=PASS
+R8_PYTHON_COMPILE=PASS
+R8_NATIVE_TARGET_GUI=PENDING
+R8_BROWSER_UI_SMOKE=NOT_RUN_TO_COMPLETION (Chromium wrapper present, underlying executable unavailable)
+R8_LIVE_SSH=PENDING; no real remote connections were made.
+SSH_CORE_R7_SHA256=3871841b6f16f908c3c9e52c126ead172adcf089ec91c9dbf9a4271e9ae873ef (byte-identical)
